@@ -107,6 +107,7 @@ float mashaAnnualRevenueIncreasedBy = (increaseByTenPercentMasha *12) - (salaryO
 float denisAnnualRevenueIncreasedBy = (increaseByTenPercentDenis * 12) - (salaryOfDenis * 12);
 float kristinaAnnualRevenueIncreasedBy = (increaseByTenPercentKristina * 12) - (salaryOfKristina * 12);
 
+
 System.out.println("Маша теперь получает " + increaseByTenPercentMasha + " рублей. Годовой доход вырос на " + mashaAnnualRevenueIncreasedBy + " рублей");
 System.out.println("Денис теперь получает " + increaseByTenPercentDenis + " рублей. Годовой доход вырос на " + denisAnnualRevenueIncreasedBy + " рублей");
 System.out.println("Кристина теперь получает " + increaseByTenPercentKristina + " рублей. Годовой доход вырос на " + kristinaAnnualRevenueIncreasedBy + " рублей");
